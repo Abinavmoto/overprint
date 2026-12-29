@@ -595,7 +595,7 @@ function Case(p: { record: Incident }) {
               type="button"
               class="bb-event"
               aria-pressed={event() === e}
-              onClick={() => jump(e.t)}
+              onClick={() => seek(e.t)}
             >
               <time>{e.time}</time>
               <span data-level={e.severity}>{e.title}</span>
